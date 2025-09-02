@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Modern Corporate Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">CorporateX</div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="hero">
+      <h1>Welcome to CorporateX</h1>
+      <p>Innovating the future of business solutions.</p>
+      <button onclick="scrollToSection('contact')">Get In Touch</button>
+    </div>
+  </header>
+  <main>
+    <section id="about">
+      <h2>About Us</h2>
+      <p>
+        CorporateX is a modern corporate agency dedicated to delivering cutting-edge business solutions. With a focus on digital transformation, we help companies unlock their full potential through technology and innovation.
+      </p>
+    </section>
+    <section id="projects">
+      <h2>Our Projects</h2>
+      <div class="projects-container">
+        <div class="project-card">
+          <h3>Project Alpha</h3>
+          <p>Cloud migration for retail businesses, driving efficiency and scalability.</p>
+        </div>
+        <div class="project-card">
+          <h3>Project Beta</h3>
+          <p>AI-powered analytics platform for actionable insights in finance.</p>
+        </div>
+        <div class="project-card">
+          <h3>Project Gamma</h3>
+          <p>Custom CRM solution for improved customer engagement and satisfaction.</p>
+        </div>
+      </div>
+    </section>
+    <section id="team">
+      <h2>Meet Our Team</h2>
+      <div class="team-container">
+        <div class="team-member">
+          <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="CEO" />
+          <h4>John Smith</h4>
+          <p>Chief Executive Officer</p>
+        </div>
+        <div class="team-member">
+          <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="CTO" />
+          <h4>Emily Johnson</h4>
+          <p>Chief Technology Officer</p>
+        </div>
+        <div class="team-member">
+          <img src="https://randomuser.me/api/portraits/men/65.jpg" alt="COO" />
+          <h4>Michael Lee</h4>
+          <p>Chief Operations Officer</p>
+        </div>
+      </div>
+    </section>
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <form id="contactForm">
+        <input type="text" name="name" placeholder="Your Name" required/>
+        <input type="email" name="email" placeholder="Your Email" required/>
+        <textarea name="message" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+      <div id="formResult"></div>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 CorporateX. All Rights Reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

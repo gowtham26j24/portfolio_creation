@@ -1,0 +1,213 @@
+/* Modern Corporate Portfolio Styles */
+
+:root {
+  --primary: #185adb;
+  --secondary: #0a1931;
+  --accent: #f5f6fa;
+  --white: #fff;
+  --gray: #e7eaf6;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', Arial, sans-serif;
+  background: var(--accent);
+  color: var(--secondary);
+}
+
+header {
+  background: linear-gradient(90deg, var(--primary) 60%, var(--secondary) 100%);
+  color: var(--white);
+  padding-bottom: 2em;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2em 5vw 1em 5vw;
+}
+
+.logo {
+  font-size: 2em;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2em;
+  margin: 0;
+}
+
+.nav-links li a {
+  color: var(--white);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color .2s;
+}
+
+.nav-links li a:hover {
+  color: var(--accent);
+}
+
+.hero {
+  text-align: center;
+  padding: 4em 2em;
+}
+
+.hero h1 {
+  font-size: 3em;
+  margin-bottom: .4em;
+}
+
+.hero p {
+  font-size: 1.2em;
+  margin-bottom: 1em;
+}
+
+.hero button {
+  background: var(--accent);
+  color: var(--primary);
+  padding: .8em 2em;
+  border: none;
+  border-radius: 25px;
+  font-size: 1em;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background .2s;
+}
+
+.hero button:hover {
+  background: var(--white);
+}
+
+main {
+  padding: 3em 5vw;
+}
+
+section {
+  margin-bottom: 3em;
+}
+
+h2 {
+  font-size: 2em;
+  margin-bottom: .6em;
+  color: var(--primary);
+  letter-spacing: 1px;
+}
+
+.projects-container {
+  display: flex;
+  gap: 2em;
+  flex-wrap: wrap;
+}
+
+.project-card {
+  background: var(--white);
+  flex: 1 1 250px;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(24, 90, 219, 0.07);
+  padding: 1.5em;
+  margin-bottom: 1em;
+  transition: transform .2s;
+}
+
+.project-card:hover {
+  transform: translateY(-6px) scale(1.03);
+  box-shadow: 0 6px 24px rgba(24, 90, 219, 0.15);
+}
+
+.team-container {
+  display: flex;
+  gap: 2em;
+  flex-wrap: wrap;
+}
+
+.team-member {
+  background: var(--white);
+  flex: 1 1 180px;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(10, 25, 49, 0.07);
+  text-align: center;
+  padding: 1.5em;
+  margin-bottom: 1em;
+}
+
+.team-member img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: .8em;
+  border: 2px solid var(--primary);
+}
+
+.team-member h4 {
+  margin: .3em 0 .2em 0;
+  color: var(--primary);
+}
+
+form#contactForm {
+  background: var(--white);
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(24, 90, 219, 0.10);
+  padding: 2em;
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  max-width: 400px;
+}
+
+form#contactForm input,
+form#contactForm textarea {
+  padding: .8em;
+  border-radius: 8px;
+  border: 1px solid var(--gray);
+  font-size: 1em;
+  font-family: inherit;
+}
+
+form#contactForm button {
+  background: var(--primary);
+  color: var(--white);
+  padding: .8em 2em;
+  border: none;
+  border-radius: 25px;
+  font-size: 1em;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background .2s;
+}
+
+form#contactForm button:hover {
+  background: var(--secondary);
+}
+
+#formResult {
+  margin-top: 1em;
+  color: var(--primary);
+  font-weight: bold;
+}
+
+footer {
+  background: var(--secondary);
+  color: var(--accent);
+  text-align: center;
+  padding: 2em 0;
+  margin-top: 3em;
+  font-size: .9em;
+}
+
+@media (max-width: 900px) {
+  .projects-container,
+  .team-container {
+    flex-direction: column;
+    gap: 1em;
+  }
+  nav {
+    flex-direction: column;
+    gap: 1em;
+  }
+}

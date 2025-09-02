@@ -1,0 +1,21 @@
+// Modern Corporate Portfolio JSS
+
+function scrollToSection(id) {
+  const section = document.getElementById(id);
+  if (section) {
+    section.scrollIntoView({ behavior: 'smooth' });
+  }
+}
+
+// Simple contact form feedback
+document.addEventListener('DOMContentLoaded', function () {
+  const form = document.getElementById('contactForm');
+  const result = document.getElementById('formResult');
+  if (form) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      result.textContent = "Thank you for your message! We'll get back to you soon.";
+      form.reset();
+    });
+  }
+});
